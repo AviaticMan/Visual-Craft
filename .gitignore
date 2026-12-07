@@ -1,0 +1,40 @@
+# Gradle
+.gradle/
+build/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.metadata/
+out/
+bin/
+*.launch
+
+# Forge development runtime and generated output
+run/
+run-data/
+logs/
+crash-reports/
+
+# Local machine configuration and secrets
+local.properties
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+
+# JVM crash dumps and logs
+hs_err_pid*
+replay_pid*
+*.hprof
+*.log
+
+# Local publishing output
+mcmodsrepo/
