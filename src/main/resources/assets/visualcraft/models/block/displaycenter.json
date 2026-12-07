@@ -1,0 +1,24 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "visualcraft:block/displaycenter",
+		"particle": "visualcraft:block/displaycenter"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 9],
+			"to": [16, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 4, 4], "texture": "#0"},
+				"east": {"uv": [4.25, 0, 6, 4], "texture": "#0"},
+				"south": {"uv": [0, 4.25, 4, 8.25], "texture": "#0"},
+				"west": {"uv": [4.25, 4.25, 6, 8.25], "texture": "#0"},
+				"up": {"uv": [10.25, 1.75, 6.25, 0], "texture": "#0"},
+				"down": {"uv": [10.25, 2, 6.25, 3.75], "texture": "#0"}
+			}
+		}
+	]
+}

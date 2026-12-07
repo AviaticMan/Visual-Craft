@@ -1,0 +1,154 @@
+{
+  "variants": {
+    "facing=north,part=single": {
+      "model": "visualcraft:block/display"
+    },
+    "facing=north,part=top_left": {
+      "model": "visualcraft:block/displaytopleft"
+    },
+    "facing=north,part=top": {
+      "model": "visualcraft:block/displaytop"
+    },
+    "facing=north,part=top_right": {
+      "model": "visualcraft:block/displaytopright"
+    },
+    "facing=north,part=left": {
+      "model": "visualcraft:block/displayleft"
+    },
+    "facing=north,part=center": {
+      "model": "visualcraft:block/displaycenter"
+    },
+    "facing=north,part=right": {
+      "model": "visualcraft:block/displayright"
+    },
+    "facing=north,part=bottom_left": {
+      "model": "visualcraft:block/displaybottomleft"
+    },
+    "facing=north,part=bottom": {
+      "model": "visualcraft:block/displaybottom"
+    },
+    "facing=north,part=bottom_right": {
+      "model": "visualcraft:block/displaybottomright"
+    },
+    "facing=east,part=single": {
+      "model": "visualcraft:block/display",
+      "y": 90
+    },
+    "facing=east,part=top_left": {
+      "model": "visualcraft:block/displaytopleft",
+      "y": 90
+    },
+    "facing=east,part=top": {
+      "model": "visualcraft:block/displaytop",
+      "y": 90
+    },
+    "facing=east,part=top_right": {
+      "model": "visualcraft:block/displaytopright",
+      "y": 90
+    },
+    "facing=east,part=left": {
+      "model": "visualcraft:block/displayleft",
+      "y": 90
+    },
+    "facing=east,part=center": {
+      "model": "visualcraft:block/displaycenter",
+      "y": 90
+    },
+    "facing=east,part=right": {
+      "model": "visualcraft:block/displayright",
+      "y": 90
+    },
+    "facing=east,part=bottom_left": {
+      "model": "visualcraft:block/displaybottomleft",
+      "y": 90
+    },
+    "facing=east,part=bottom": {
+      "model": "visualcraft:block/displaybottom",
+      "y": 90
+    },
+    "facing=east,part=bottom_right": {
+      "model": "visualcraft:block/displaybottomright",
+      "y": 90
+    },
+    "facing=south,part=single": {
+      "model": "visualcraft:block/display",
+      "y": 180
+    },
+    "facing=south,part=top_left": {
+      "model": "visualcraft:block/displaytopleft",
+      "y": 180
+    },
+    "facing=south,part=top": {
+      "model": "visualcraft:block/displaytop",
+      "y": 180
+    },
+    "facing=south,part=top_right": {
+      "model": "visualcraft:block/displaytopright",
+      "y": 180
+    },
+    "facing=south,part=left": {
+      "model": "visualcraft:block/displayleft",
+      "y": 180
+    },
+    "facing=south,part=center": {
+      "model": "visualcraft:block/displaycenter",
+      "y": 180
+    },
+    "facing=south,part=right": {
+      "model": "visualcraft:block/displayright",
+      "y": 180
+    },
+    "facing=south,part=bottom_left": {
+      "model": "visualcraft:block/displaybottomleft",
+      "y": 180
+    },
+    "facing=south,part=bottom": {
+      "model": "visualcraft:block/displaybottom",
+      "y": 180
+    },
+    "facing=south,part=bottom_right": {
+      "model": "visualcraft:block/displaybottomright",
+      "y": 180
+    },
+    "facing=west,part=single": {
+      "model": "visualcraft:block/display",
+      "y": 270
+    },
+    "facing=west,part=top_left": {
+      "model": "visualcraft:block/displaytopleft",
+      "y": 270
+    },
+    "facing=west,part=top": {
+      "model": "visualcraft:block/displaytop",
+      "y": 270
+    },
+    "facing=west,part=top_right": {
+      "model": "visualcraft:block/displaytopright",
+      "y": 270
+    },
+    "facing=west,part=left": {
+      "model": "visualcraft:block/displayleft",
+      "y": 270
+    },
+    "facing=west,part=center": {
+      "model": "visualcraft:block/displaycenter",
+      "y": 270
+    },
+    "facing=west,part=right": {
+      "model": "visualcraft:block/displayright",
+      "y": 270
+    },
+    "facing=west,part=bottom_left": {
+      "model": "visualcraft:block/displaybottomleft",
+      "y": 270
+    },
+    "facing=west,part=bottom": {
+      "model": "visualcraft:block/displaybottom",
+      "y": 270
+    },
+    "facing=west,part=bottom_right": {
+      "model": "visualcraft:block/displaybottomright",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "block.visualcraft.display": "Display",
+  "item_group.visualcraft.visual_craft": "Visual Craft",
+  "gui.visualcraft.display_title": "VisualCraft Display Configuration",
+  "gui.visualcraft.enter_url": "Enter Video / YouTube URL:",
+  "gui.visualcraft.url_field": "Video URL",
+  "gui.visualcraft.play": "Play",
+  "gui.visualcraft.pause": "Pause",
+  "gui.visualcraft.stop": "Stop",
+  "gui.visualcraft.close": "Cancel",
+  "options.visualcraft.video_volume": "Visual Craft"
+}
